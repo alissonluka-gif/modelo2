@@ -38,11 +38,13 @@
 }
 
 .bg-luxury-gradient {
-  background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+  background: linear-gradient(135deg, #d4af37, #fcf6ba, #b38728, #fbf5b7, #d4af37);
 }
 
 .text-gold {
   @apply bg-clip-text text-transparent bg-luxury-gradient;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3)) brightness(1.2);
+  display: inline-block;
 }
 
 .glow-primary {
