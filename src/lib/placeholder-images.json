@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-portrait",
-      "description": "Retrato de luxo com iluminação dramática",
-      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoaWdoJTIwZmFzaGlvbiUyMHBvcnRyYWl0JTIwZGFya3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fashion dark"
+      "description": "A nova face da AURA VIP",
+      "imageUrl": "https://i.postimg.cc/V5QHBSBn/Cn-P-01022026-161140.png",
+      "imageHint": "fashion portrait"
     },
     {
       "id": "gallery-1",

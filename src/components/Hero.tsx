@@ -17,12 +17,12 @@ export function Hero() {
       <div className="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-10 text-center lg:text-left order-2 lg:order-1">
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 text-white text-[10px] uppercase tracking-[0.3em] font-bold">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 text-white text-[10px] uppercase tracking-[0.3em] font-black">
               <Crown className="h-3 w-3" /> Membro de Elite
             </div>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] uppercase">
               O Lado <br />
-              <span className="text-white/40">Oculto</span> do Luxo
+              <span className="text-white/30">Oculto</span> do Luxo
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0 leading-relaxed font-light">
               Uma curadoria de momentos íntimos e produções cinematográficas que você não encontrará em nenhum outro lugar do mundo.
@@ -38,22 +38,23 @@ export function Hero() {
             </Button>
             <div className="text-left">
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Status do Círculo</p>
-              <p className="text-sm font-bold text-white uppercase tracking-tighter">84 vagas restantes este mês</p>
+              <p className="text-sm font-black text-white uppercase tracking-tighter">84 vagas restantes este mês</p>
             </div>
           </div>
         </div>
         
         <div className="relative order-1 lg:order-2">
-          <div className="relative w-full max-w-md mx-auto aspect-[4/5] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.5)]">
+          <div className="relative w-full max-w-md mx-auto aspect-[4/5] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.5)] border border-white/5">
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
             <Image
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover scale-105"
+              className="object-cover scale-100"
               quality={100}
               priority
               data-ai-hint={heroImage.imageHint}
+              unoptimized
             />
           </div>
         </div>
