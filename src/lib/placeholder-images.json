@@ -8,37 +8,37 @@
     },
     {
       "id": "gallery-1",
-      "description": "Card 1 - Essência Revelada",
-      "imageUrl": "https://i.postimg.cc/VLYcT6xT/Cn-P-01022026-165711.png",
+      "description": "Nova Revelação - ESSÊNCIA VIP",
+      "imageUrl": "https://i.postimg.cc/8Cv3sg8s/Cn-P-01022026-165806.png",
       "imageHint": "fashion model"
     },
     {
       "id": "gallery-2",
-      "description": "Card 2 - Estética Noir",
+      "description": "Essência Revelada",
+      "imageUrl": "https://i.postimg.cc/VLYcT6xT/Cn-P-01022026-165711.png",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Estética Noir",
       "imageUrl": "https://i.postimg.cc/V5QHBSBn/Cn-P-01022026-161140.png",
       "imageHint": "noir aesthetic"
     },
     {
-      "id": "gallery-3",
-      "description": "Card 3 - Detalhes de Luxo",
-      "imageUrl": "https://images.unsplash.com/photo-1653854793537-d3b73e5b6d07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBkZXRhaWx8ZW58MHx8fHwxNzY5OTczOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "luxury detail"
-    },
-    {
       "id": "locked-4",
-      "description": "Card 4 - Área Restrita",
+      "description": "Área Restrita",
       "imageUrl": "https://images.unsplash.com/photo-1654000902729-2f1657642657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "model shadow"
     },
     {
       "id": "locked-5",
-      "description": "Card 5 - Elegância Oculta",
+      "description": "Elegância Oculta",
       "imageUrl": "https://images.unsplash.com/photo-1640303850203-7bf7c76b4557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzM0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "elegant dark"
     },
     {
       "id": "locked-6",
-      "description": "Card 6 - O Toque Final",
+      "description": "O Toque Final",
       "imageUrl": "https://images.unsplash.com/photo-1634390618228-2fe329fc7546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXNoaW9uJTIwZ29sZHxlbnwwfHx8fDE3Njk5NzM5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fashion gold"
     }
