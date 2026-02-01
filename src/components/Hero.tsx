@@ -58,11 +58,6 @@ export function Hero() {
               data-ai-hint={heroImage.imageHint}
             />
           </div>
-          {/* Badge flutuante minimalista */}
-          <div className="absolute top-10 -right-4 bg-background/80 backdrop-blur-md p-6 border border-white/10 hidden md:block z-20">
-            <p className="text-4xl font-serif font-bold text-gold">4K</p>
-            <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Qualidade Cinema</p>
-          </div>
         </div>
       </div>
     </section>
