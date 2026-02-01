@@ -3,7 +3,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'AURA VIP | O Lado Oculto do Luxo',
+  title: 'ESSÊNCIA VIP | O Lado Oculto do Luxo',
   description: 'Uma experiência visual sem precedentes. Descubra o que acontece quando a elegância encontra o proibido.',
 };
 
