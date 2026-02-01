@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -40,15 +39,15 @@ export function PixPaymentDialog({ open, onOpenChange, planName, price }: PixPay
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-md rounded-3xl overflow-hidden">
+      <DialogContent className="sm:max-w-md rounded-3xl overflow-hidden bg-card border-white/10">
         <DialogHeader>
           <DialogTitle className="text-2xl font-bold text-center">Pagamento PIX</DialogTitle>
           <DialogDescription className="text-center text-muted-foreground">
-            Finalize sua assinatura do plano <span className="text-primary font-semibold">{planName}</span> por <span className="font-bold">{price}</span>.
+            Finalize sua assinatura do plano <span className="text-white font-semibold">{planName}</span> por <span className="font-bold">{price}</span>.
           </DialogDescription>
         </DialogHeader>
         <div className="flex flex-col items-center justify-center space-y-6 py-4">
-          <div className="bg-white p-4 rounded-2xl shadow-inner border-2 border-dashed border-primary/20">
+          <div className="bg-white p-4 rounded-2xl shadow-inner border-2 border-dashed border-white/20">
             <div className="relative w-48 h-48">
               <Image
                 src={qrCodeUrl}
@@ -66,12 +65,12 @@ export function PixPaymentDialog({ open, onOpenChange, planName, price }: PixPay
               <Input
                 readOnly
                 value={pixCode}
-                className="bg-muted border-none focus-visible:ring-1 focus-visible:ring-primary rounded-xl"
+                className="bg-muted border-none focus-visible:ring-1 focus-visible:ring-white rounded-xl text-white"
               />
               <Button
                 onClick={handleCopy}
                 size="icon"
-                className="shrink-0 bg-primary hover:bg-primary/90 rounded-xl"
+                className="shrink-0 bg-white hover:bg-white/90 text-black rounded-xl"
               >
                 {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
               </Button>

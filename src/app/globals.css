@@ -1,4 +1,3 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -11,19 +10,19 @@
     --card-foreground: 0 0% 98%;
     --popover: 240 10% 4%;
     --popover-foreground: 0 0% 98%;
-    --primary: 43 96% 58%;
+    --primary: 0 0% 98%;
     --primary-foreground: 240 10% 4%;
     --secondary: 240 5% 15%;
     --secondary-foreground: 0 0% 98%;
     --muted: 240 5% 15%;
     --muted-foreground: 240 5% 65%;
-    --accent: 43 96% 58%;
-    --accent-foreground: 240 10% 4%;
+    --accent: 240 5% 25%;
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 5% 15%;
     --input: 240 5% 15%;
-    --ring: 43 96% 58%;
+    --ring: 0 0% 98%;
     --radius: 0.75rem;
   }
 }
@@ -37,16 +36,6 @@
   }
 }
 
-.bg-luxury-gradient {
-  background: linear-gradient(135deg, #d4af37, #fcf6ba, #b38728, #fbf5b7, #d4af37);
-}
-
-.text-gold {
-  @apply bg-clip-text text-transparent bg-luxury-gradient;
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3)) brightness(1.2);
-  display: inline-block;
-}
-
 .glow-primary {
-  box-shadow: 0 0 20px rgba(191, 149, 63, 0.3);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
 }

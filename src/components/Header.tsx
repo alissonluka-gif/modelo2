@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -27,14 +26,14 @@ export function Header() {
       )}
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
-        <Link href="/" className="text-2xl md:text-3xl font-bold tracking-[0.2em] text-gold font-serif">
+        <Link href="/" className="text-2xl md:text-3xl font-bold tracking-[0.2em] text-white font-serif">
           AURA VIP
         </Link>
         <nav className="flex items-center gap-6">
-          <Link href="#galeria" className="hidden md:block text-xs uppercase tracking-widest font-medium hover:text-primary transition-colors">Galeria</Link>
+          <Link href="#galeria" className="hidden md:block text-xs uppercase tracking-widest font-medium hover:text-white/70 transition-colors">Galeria</Link>
           <Button
             asChild
-            className="bg-luxury-gradient hover:opacity-90 text-black font-bold transition-all shadow-xl rounded-none px-8 h-12 uppercase tracking-tighter"
+            className="bg-white hover:bg-white/90 text-black font-bold transition-all shadow-xl rounded-none px-8 h-12 uppercase tracking-tighter"
           >
             <Link href="#planos">Assinar Agora</Link>
           </Button>

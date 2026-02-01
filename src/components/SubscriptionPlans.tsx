@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -64,7 +63,7 @@ export function SubscriptionPlans() {
     <section id="planos" className="py-32 bg-background relative">
       <div className="container mx-auto px-4">
         <div className="text-center space-y-6 mb-24">
-          <h2 className="text-4xl md:text-6xl font-bold font-serif">Níveis de <span className="text-gold">Prestígio</span></h2>
+          <h2 className="text-4xl md:text-6xl font-bold font-serif">Níveis de <span className="text-white">Prestígio</span></h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-light text-lg">
             Escolha sua porta de entrada para o círculo mais exclusivo de conteúdo premium.
           </p>
@@ -76,11 +75,11 @@ export function SubscriptionPlans() {
               key={plan.name}
               className={cn(
                 "relative flex flex-col transition-all duration-500 border-white/5 rounded-none overflow-hidden bg-card",
-                plan.popular ? "border-primary/50 shadow-[0_0_50px_rgba(191,149,63,0.15)] scale-105 z-10" : "hover:border-primary/20"
+                plan.popular ? "border-white/30 shadow-[0_0_50px_rgba(255,255,255,0.05)] scale-105 z-10" : "hover:border-white/10"
               )}
             >
               {plan.popular && (
-                <div className="absolute top-0 right-0 bg-luxury-gradient text-black text-[9px] font-black uppercase tracking-[0.2em] px-5 py-2">
+                <div className="absolute top-0 right-0 bg-white text-black text-[9px] font-black uppercase tracking-[0.2em] px-5 py-2">
                   Recomendado
                 </div>
               )}
@@ -96,8 +95,8 @@ export function SubscriptionPlans() {
                 <ul className="space-y-4">
                   {plan.benefits.map((benefit) => (
                     <li key={benefit} className="flex items-center gap-3 text-sm">
-                      <div className="h-5 w-5 rounded-full border border-primary/30 flex items-center justify-center shrink-0">
-                        <Check className="h-3 w-3 text-primary" />
+                      <div className="h-5 w-5 rounded-full border border-white/30 flex items-center justify-center shrink-0">
+                        <Check className="h-3 w-3 text-white" />
                       </div>
                       <span className="text-muted-foreground font-light">{benefit}</span>
                     </li>
@@ -110,7 +109,7 @@ export function SubscriptionPlans() {
                   className={cn(
                     "w-full font-bold py-8 rounded-none transition-all uppercase tracking-[0.2em]",
                     plan.popular
-                      ? "bg-luxury-gradient text-black hover:opacity-90"
+                      ? "bg-white text-black hover:bg-white/90"
                       : "bg-transparent border border-white/10 text-white hover:bg-white/5"
                   )}
                 >
@@ -122,7 +121,7 @@ export function SubscriptionPlans() {
         </div>
         
         <div className="mt-16 flex items-center justify-center gap-4 text-muted-foreground text-[10px] uppercase tracking-[0.3em]">
-          <ShieldCheck className="h-4 w-4 text-primary" /> Pagamento 100% Criptografado e Sigiloso
+          <ShieldCheck className="h-4 w-4 text-white/40" /> Pagamento 100% Criptografado e Sigiloso
         </div>
       </div>
 
