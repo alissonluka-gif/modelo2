@@ -2,20 +2,20 @@
   "placeholderImages": [
     {
       "id": "hero-portrait",
-      "description": "A nova face da AURA VIP",
-      "imageUrl": "https://i.postimg.cc/V5QHBSBn/Cn-P-01022026-161140.png",
+      "description": "A nova face da ESSÊNCIA VIP",
+      "imageUrl": "https://i.postimg.cc/wBrKRjPh/Cn-P-01022026-161337.png",
       "imageHint": "fashion portrait"
     },
     {
       "id": "gallery-1",
       "description": "Card 1 - Essência Principal",
-      "imageUrl": "https://i.postimg.cc/V5QHBSBn/Cn-P-01022026-161140.png",
+      "imageUrl": "https://i.postimg.cc/wBrKRjPh/Cn-P-01022026-161337.png",
       "imageHint": "fashion model"
     },
     {
       "id": "gallery-2",
       "description": "Card 2 - Estética Noir",
-      "imageUrl": "https://images.unsplash.com/photo-1608629502174-6411036e7afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxub2lyJTIwYWVzdGhldGljfGVufDB8fHx8MTc2OTk3MzQxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1736632211111-19e406e8a8ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxub2lyJTIwYWVzdGhldGljfGVufDB8fHx8MTc2OTk3MzQxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "noir aesthetic"
     },
     {
@@ -27,19 +27,19 @@
     {
       "id": "locked-4",
       "description": "Card 4 - Área Restrita",
-      "imageUrl": "https://images.unsplash.com/photo-1640896574566-7cf739729069?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1650559117747-6dd115383cb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZWwlMjBzaGFkb3d8ZW58MHx8fHwxNzY5OTczOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "model shadow"
     },
     {
       "id": "locked-5",
       "description": "Card 5 - Elegância Oculta",
-      "imageUrl": "https://images.unsplash.com/photo-1769668812792-aa45d1369934?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzM0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1684786714217-7b8e51331ed2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGRhcmt8ZW58MHx8fHwxNzY5OTczNDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "elegant dark"
     },
     {
       "id": "locked-6",
       "description": "Card 6 - O Toque Final",
-      "imageUrl": "https://images.unsplash.com/photo-1633810545227-3c2f43741eea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYXNoaW9uJTIwZ29sZHxlbnwwfHx8fDE3Njk5NzM5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1634390618228-2fe329fc7546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXNoaW9uJTIwZ29sZHxlbnwwfHx8fDE3Njk5NzM5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fashion gold"
     }
   ]
