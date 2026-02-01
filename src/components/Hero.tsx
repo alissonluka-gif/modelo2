@@ -44,18 +44,18 @@ export function Hero() {
         </div>
         
         <div className="relative order-1 lg:order-2">
-          <div className="relative w-full max-w-md mx-auto aspect-[4/5] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.5)] border border-white/5">
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+          <div className="relative w-full max-w-md mx-auto aspect-[4/5] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.5)] border border-white/5 bg-muted">
             <Image
               src={heroImage.imageUrl}
               alt={heroImage.description}
               fill
-              className="object-cover scale-100"
+              className="object-cover scale-100 z-0"
               quality={100}
               priority
               data-ai-hint={heroImage.imageHint}
               unoptimized
             />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent z-10"></div>
           </div>
         </div>
       </div>
