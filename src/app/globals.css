@@ -5,26 +5,26 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 333 20% 10%;
-    --card: 0 0% 100%;
-    --card-foreground: 333 20% 10%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 333 20% 10%;
-    --primary: 333 91% 55%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 255 82% 70%;
-    --secondary-foreground: 333 20% 10%;
-    --muted: 333 10% 96%;
-    --muted-foreground: 333 10% 40%;
-    --accent: 255 82% 70%;
-    --accent-foreground: 0 0% 100%;
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 4%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 43 96% 58%;
+    --primary-foreground: 240 10% 4%;
+    --secondary: 240 5% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 43 96% 58%;
+    --accent-foreground: 240 10% 4%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 333 15% 90%;
-    --input: 333 15% 90%;
-    --ring: 333 91% 55%;
-    --radius: 1rem;
+    --border: 240 5% 15%;
+    --input: 240 5% 15%;
+    --ring: 43 96% 58%;
+    --radius: 0.75rem;
   }
 }
 
@@ -37,10 +37,14 @@
   }
 }
 
-.bg-hero-gradient {
-  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+.bg-luxury-gradient {
+  background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
 }
 
-.text-gradient {
-  @apply bg-clip-text text-transparent bg-hero-gradient;
+.text-gold {
+  @apply bg-clip-text text-transparent bg-luxury-gradient;
+}
+
+.glow-primary {
+  box-shadow: 0 0 20px rgba(191, 149, 63, 0.3);
 }

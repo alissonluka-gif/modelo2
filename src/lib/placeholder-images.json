@@ -2,57 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-portrait",
-      "description": "Retrato principal da modelo",
-      "imageUrl": "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2RlbCUyMHBvcnRyYWl0fGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "model portrait"
+      "description": "Retrato de luxo com iluminação dramática",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoaWdoJTIwZmFzaGlvbiUyMHBvcnRyYWl0JTIwZGFya3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion dark"
     },
     {
       "id": "gallery-1",
-      "description": "Foto da galeria 1",
-      "imageUrl": "https://images.unsplash.com/photo-1637248666034-d5f4e91870a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYXNoaW9uJTIwYWVzdGhldGljfGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fashion aesthetic"
+      "description": "Estética noir minimalista",
+      "imageUrl": "https://images.unsplash.com/photo-1509633283477-04023c0ad605?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaWxtJTIwbm9pciUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "noir aesthetic"
     },
     {
       "id": "gallery-2",
-      "description": "Foto da galeria 2",
-      "imageUrl": "https://images.unsplash.com/photo-1666112622898-89185b21240a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xhbW91ciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2OTk2NTM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "glamour portrait"
+      "description": "Retrato glamour sofisticado",
+      "imageUrl": "https://images.unsplash.com/photo-1614030610332-9844f944358a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnbGFtb3VyJTIwZGFya3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glamour dark"
     },
     {
       "id": "gallery-3",
-      "description": "Foto da galeria 3",
-      "imageUrl": "https://images.unsplash.com/photo-1682397125309-56077754235d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlZGl0b3JpYWwlMjBmYXNoaW9ufGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "editorial fashion"
-    },
-    {
-      "id": "gallery-4",
-      "description": "Foto da galeria 4",
-      "imageUrl": "https://images.unsplash.com/photo-1751713971658-cc5a3eaa2e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc3RpYyUyMHBvcnRyYWl0fGVufDB8fHx8MTc2OTk2NTM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "artistic portrait"
-    },
-    {
-      "id": "gallery-5",
-      "description": "Foto da galeria 5",
-      "imageUrl": "https://images.unsplash.com/flagged/photo-1562053690-62f7812fd0de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1cmJhbiUyMHN0eWxlfGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "urban style"
+      "description": "Detalhes de luxo e seda",
+      "imageUrl": "https://images.unsplash.com/photo-1594913785162-e6785b493bd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2lsayUyMGZhc2hpb24lMjBkYXJrfGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk fashion"
     },
     {
       "id": "locked-1",
-      "description": "Conteúdo exclusivo 1",
-      "imageUrl": "https://images.unsplash.com/photo-1660673498045-5f67893a7e56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsaWZlc3R5bGUlMjBleGNsdXNpdmV8ZW58MHx8fHwxNzY5OTcyMzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lifestyle exclusive"
+      "description": "Mistério nas sombras",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "model shadows"
     },
     {
       "id": "locked-2",
-      "description": "Conteúdo exclusivo 2",
-      "imageUrl": "https://images.unsplash.com/photo-1738747597484-5fda128f35b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmF2ZWwlMjBleGNsdXNpdmV8ZW58MHx8fHwxNzY5OTcyMzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "travel exclusive"
+      "description": "Elegância proibida",
+      "imageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzIzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant dark"
     },
     {
       "id": "locked-3",
-      "description": "Conteúdo exclusivo 3",
-      "imageUrl": "https://images.unsplash.com/photo-1718913134925-a7054f3656a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmVhdXR5JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY5OTcyMzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beauty portrait"
+      "description": "O toque do ouro",
+      "imageUrl": "https://images.unsplash.com/photo-1618220179428-22790b461013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8Z29sZCUyMG1vZGVsfGVufDB8fHx8MTc2OTk3MjM0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold model"
     }
   ]
 }
