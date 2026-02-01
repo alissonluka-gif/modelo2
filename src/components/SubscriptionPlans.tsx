@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -63,7 +64,7 @@ export function SubscriptionPlans() {
     <section id="planos" className="py-32 bg-background relative">
       <div className="container mx-auto px-4">
         <div className="text-center space-y-6 mb-24">
-          <h2 className="text-4xl md:text-6xl font-bold font-serif">Níveis de <span className="text-white">Prestígio</span></h2>
+          <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tighter">Níveis de <span className="text-white">Prestígio</span></h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-light text-lg">
             Escolha sua porta de entrada para o círculo mais exclusivo de conteúdo premium.
           </p>
@@ -84,13 +85,13 @@ export function SubscriptionPlans() {
                 </div>
               )}
               <CardHeader className="pt-10">
-                <CardTitle className="text-2xl font-serif tracking-wide">{plan.name}</CardTitle>
+                <CardTitle className="text-2xl font-black uppercase tracking-tight">{plan.name}</CardTitle>
                 <CardDescription className="font-light">{plan.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-1 space-y-10 pt-6">
                 <div className="flex items-baseline gap-1">
-                  <span className="text-5xl font-bold font-serif">{plan.price}</span>
-                  <span className="text-muted-foreground text-xs uppercase tracking-widest">{plan.period}</span>
+                  <span className="text-5xl font-black tracking-tighter">{plan.price}</span>
+                  <span className="text-muted-foreground text-[10px] font-bold uppercase tracking-widest">{plan.period}</span>
                 </div>
                 <ul className="space-y-4">
                   {plan.benefits.map((benefit) => (
@@ -107,7 +108,7 @@ export function SubscriptionPlans() {
                 <Button
                   onClick={() => setSelectedPlan({ name: plan.name, price: plan.price })}
                   className={cn(
-                    "w-full font-bold py-8 rounded-none transition-all uppercase tracking-[0.2em]",
+                    "w-full font-black py-8 rounded-none transition-all uppercase tracking-[0.2em]",
                     plan.popular
                       ? "bg-white text-black hover:bg-white/90"
                       : "bg-transparent border border-white/10 text-white hover:bg-white/5"
@@ -120,7 +121,7 @@ export function SubscriptionPlans() {
           ))}
         </div>
         
-        <div className="mt-16 flex items-center justify-center gap-4 text-muted-foreground text-[10px] uppercase tracking-[0.3em]">
+        <div className="mt-16 flex items-center justify-center gap-4 text-muted-foreground text-[10px] uppercase tracking-[0.3em] font-bold">
           <ShieldCheck className="h-4 w-4 text-white/40" /> Pagamento 100% Criptografado e Sigiloso
         </div>
       </div>

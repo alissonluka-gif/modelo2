@@ -11,17 +11,17 @@ import {
 
 const faqs = [
   {
-    icon: <ShieldCheck className="h-6 w-6 text-primary" />,
+    icon: <ShieldCheck className="h-6 w-6 text-white" />,
     question: "O acesso é seguro?",
     answer: "Sim! Utilizamos tecnologia de ponta para garantir que seus dados e sua navegação sejam 100% protegidos e sigilosos.",
   },
   {
-    icon: <Lock className="h-6 w-6 text-primary" />,
+    icon: <Lock className="h-6 w-6 text-white" />,
     question: "Minha privacidade é garantida?",
     answer: "Sua identidade nunca será exposta. A fatura aparece com um nome discreto na sua conta, garantindo total anonimato.",
   },
   {
-    icon: <CreditCard className="h-6 w-6 text-primary" />,
+    icon: <CreditCard className="h-6 w-6 text-white" />,
     question: "Como funciona o cancelamento?",
     answer: "Você tem total liberdade. Pode cancelar sua renovação a qualquer momento diretamente pelo painel, sem taxas extras.",
   },
@@ -32,7 +32,7 @@ export function FAQ() {
     <section className="py-24 bg-background border-t border-white/5">
       <div className="container mx-auto px-4">
         <div className="text-center space-y-4 mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold font-serif">Dúvidas Frequentes</h2>
+          <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter">Dúvidas Frequentes</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto font-light">
             Tudo o que você precisa saber para assinar com total segurança e tranquilidade.
           </p>
@@ -45,7 +45,7 @@ export function FAQ() {
                 <div className="mb-4 bg-white/5 w-fit p-4 border border-white/10">
                   {faq.icon}
                 </div>
-                <CardTitle className="text-xl font-serif font-bold tracking-tight">{faq.question}</CardTitle>
+                <CardTitle className="text-xl font-black uppercase tracking-tight">{faq.question}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground leading-relaxed font-light">

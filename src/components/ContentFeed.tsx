@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -15,14 +16,14 @@ export function ContentFeed() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-end justify-between mb-20 gap-8">
           <div className="space-y-4 max-w-2xl">
-            <h2 className="text-4xl md:text-6xl font-bold font-serif leading-tight">Crônicas <span className="italic">Visuais</span></h2>
+            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Crônicas <span className="text-white/30">Visuais</span></h2>
             <p className="text-muted-foreground font-light text-lg">
               Fragmentos de uma vida privada, capturados com a estética do cinema noir e a sofisticação da alta costura.
             </p>
           </div>
           <div className="bg-card p-6 border border-white/5 inline-block">
             <p className="text-[10px] uppercase tracking-[0.3em] text-white/60 font-bold mb-2">Próxima Revelação</p>
-            <p className="text-2xl font-serif font-bold tracking-widest text-foreground">14:22:05</p>
+            <p className="text-2xl font-black tracking-widest text-foreground">14:22:05</p>
           </div>
         </div>
 
@@ -59,11 +60,11 @@ export function ContentFeed() {
                 <div className="mb-6 border border-white/20 p-4 rounded-full">
                   <Lock className="h-8 w-8 text-white" />
                 </div>
-                <h3 className="text-xl font-serif font-bold mb-2 tracking-wide">Área Restrita</h3>
+                <h3 className="text-xl font-black mb-2 tracking-tight uppercase">Área Restrita</h3>
                 <p className="text-xs text-muted-foreground uppercase tracking-widest leading-relaxed">
                   Conteúdo disponível apenas para assinantes do Círculo de Elite
                 </p>
-                <Button variant="link" className="mt-4 text-white uppercase text-[10px] tracking-[0.2em] font-bold hover:no-underline hover:text-white/70 transition-colors">
+                <Button variant="link" className="mt-4 text-white uppercase text-[10px] tracking-[0.2em] font-black hover:no-underline hover:text-white/70 transition-colors">
                   Desbloquear <Eye className="ml-2 h-3 w-3" />
                 </Button>
               </div>
@@ -75,7 +76,7 @@ export function ContentFeed() {
           <Button
             asChild
             size="lg"
-            className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-bold px-16 py-8 rounded-none transition-all uppercase tracking-[0.2em]"
+            className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-black px-16 py-8 rounded-none transition-all uppercase tracking-[0.2em]"
           >
             <Link href="#planos">Explorar o Acervo Completo</Link>
           </Button>

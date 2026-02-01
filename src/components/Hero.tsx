@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -19,9 +20,9 @@ export function Hero() {
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 text-white text-[10px] uppercase tracking-[0.3em] font-bold">
               <Crown className="h-3 w-3" /> Membro de Elite
             </div>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[0.9] font-serif">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] uppercase">
               O Lado <br />
-              <span className="italic">Oculto</span> do Luxo
+              <span className="text-white/40">Oculto</span> do Luxo
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0 leading-relaxed font-light">
               Uma curadoria de momentos íntimos e produções cinematográficas que você não encontrará em nenhum outro lugar do mundo.
@@ -37,7 +38,7 @@ export function Hero() {
             </Button>
             <div className="text-left">
               <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Status do Círculo</p>
-              <p className="text-sm font-bold text-white">84 vagas restantes este mês</p>
+              <p className="text-sm font-bold text-white uppercase tracking-tighter">84 vagas restantes este mês</p>
             </div>
           </div>
         </div>
