@@ -16,7 +16,7 @@ export function ContentFeed() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row items-end justify-between mb-20 gap-8">
           <div className="space-y-4 max-w-2xl">
-            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Crônicas <span className="text-white/30">Visuais</span></h2>
+            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Crônicas Visuais</h2>
             <p className="text-muted-foreground font-light text-lg">
               Fragmentos de uma vida privada, capturados com a estética do cinema noir e a sofisticação da alta costura.
             </p>
