@@ -2,38 +2,38 @@
   "placeholderImages": [
     {
       "id": "hero-portrait",
-      "description": "A nova face da ESSÊNCIA VIP",
+      "description": "Destaque Principal - ESSÊNCIA VIP",
       "imageUrl": "https://i.postimg.cc/wBrKRjPh/Cn-P-01022026-161337.png",
       "imageHint": "fashion portrait"
     },
     {
       "id": "gallery-1",
-      "description": "Card 1 - Essência Principal",
-      "imageUrl": "https://i.postimg.cc/wBrKRjPh/Cn-P-01022026-161337.png",
+      "description": "Card 1 - Essência Revelada",
+      "imageUrl": "https://i.postimg.cc/V5QHBSBn/Cn-P-01022026-161140.png",
       "imageHint": "fashion model"
     },
     {
       "id": "gallery-2",
       "description": "Card 2 - Estética Noir",
-      "imageUrl": "https://images.unsplash.com/photo-1736632211111-19e406e8a8ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxub2lyJTIwYWVzdGhldGljfGVufDB8fHx8MTc2OTk3MzQxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1608629502174-6411036e7afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxub2lyJTIwYWVzdGhldGljfGVufDB8fHx8MTc2OTk3MzQxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "noir aesthetic"
     },
     {
       "id": "gallery-3",
       "description": "Card 3 - Detalhes de Luxo",
-      "imageUrl": "https://images.unsplash.com/photo-1625259960906-725234a78ed8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBkZXRhaWx8ZW58MHx8fHwxNzY5OTczOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1653854793537-d3b73e5b6d07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBkZXRhaWx8ZW58MHx8fHwxNzY5OTczOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "luxury detail"
     },
     {
       "id": "locked-4",
       "description": "Card 4 - Área Restrita",
-      "imageUrl": "https://images.unsplash.com/photo-1650559117747-6dd115383cb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZWwlMjBzaGFkb3d8ZW58MHx8fHwxNzY5OTczOTQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1654000902729-2f1657642657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "model shadow"
     },
     {
       "id": "locked-5",
       "description": "Card 5 - Elegância Oculta",
-      "imageUrl": "https://images.unsplash.com/photo-1684786714217-7b8e51331ed2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGRhcmt8ZW58MHx8fHwxNzY5OTczNDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1640303850203-7bf7c76b4557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzM0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "elegant dark"
     },
     {
