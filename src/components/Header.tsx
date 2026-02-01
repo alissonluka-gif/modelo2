@@ -28,7 +28,7 @@ export function Header() {
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
         <Link href="/" className="text-2xl md:text-3xl font-black tracking-[0.2em] text-white uppercase">
-          ESSÊNCIA VIP
+          Vera Arcana
         </Link>
         <nav className="flex items-center gap-6">
           <Link href="#galeria" className="hidden md:block text-[10px] uppercase tracking-[0.3em] font-black hover:text-white/70 transition-colors">Galeria</Link>

@@ -17,9 +17,9 @@ export default function Home() {
       
       <footer className="py-12 bg-background border-t border-border">
         <div className="container mx-auto px-4 text-center space-y-4">
-          <p className="text-2xl font-bold text-primary tracking-tighter">ESSÊNCIA VIP</p>
+          <p className="text-2xl font-bold text-primary tracking-tighter uppercase">Vera Arcana</p>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Essência VIP. Todos os direitos reservados. 
+            © {new Date().getFullYear()} Vera Arcana. Todos os direitos reservados. 
             <br />Conteúdo proibido para menores de 18 anos.
           </p>
           <div className="flex justify-center gap-6 text-xs font-semibold text-muted-foreground">

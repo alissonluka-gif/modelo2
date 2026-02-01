@@ -21,8 +21,8 @@ export function Hero() {
               <Crown className="h-3 w-3" /> Membro de Elite
             </div>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] uppercase">
-              ESSÊNCIA <br />
-              <span className="text-white/30">VIP</span>
+              Vera <br />
+              <span className="text-white/30">Arcana</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-lg mx-auto lg:mx-0 leading-relaxed font-light">
               Uma curadoria de momentos íntimos e produções cinematográficas que você não encontrará em nenhum outro lugar do mundo.

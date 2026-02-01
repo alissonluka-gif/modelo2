@@ -2,19 +2,19 @@
   "placeholderImages": [
     {
       "id": "hero-portrait",
-      "description": "Destaque Principal - ESSÊNCIA VIP",
+      "description": "Destaque Principal - Vera Arcana",
       "imageUrl": "https://i.postimg.cc/wBrKRjPh/Cn-P-01022026-161337.png",
       "imageHint": "fashion portrait"
     },
     {
       "id": "gallery-1",
-      "description": "Nova Revelação - ESSÊNCIA VIP",
+      "description": "Nova Revelação - Vera Arcana",
       "imageUrl": "https://i.postimg.cc/8Cv3sg8s/Cn-P-01022026-165806.png",
       "imageHint": "fashion model"
     },
     {
       "id": "gallery-2",
-      "description": "Essência Revelada",
+      "description": "Vera Revelada",
       "imageUrl": "https://i.postimg.cc/VLYcT6xT/Cn-P-01022026-165711.png",
       "imageHint": "fashion model"
     },
@@ -27,19 +27,19 @@
     {
       "id": "locked-4",
       "description": "Área Restrita",
-      "imageUrl": "https://images.unsplash.com/photo-1654000902729-2f1657642657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1657562952690-67e259b3138e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2RlbCUyMHNoYWRvd3xlbnwwfHx8fDE3Njk5NzM5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "model shadow"
     },
     {
       "id": "locked-5",
       "description": "Elegância Oculta",
-      "imageUrl": "https://images.unsplash.com/photo-1640303850203-7bf7c76b4557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzM0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758783505014-eb44b02a711a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxlbGVnYW50JTIwZGFya3xlbnwwfHx8fDE3Njk5NzM0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "elegant dark"
     },
     {
       "id": "locked-6",
       "description": "O Toque Final",
-      "imageUrl": "https://images.unsplash.com/photo-1634390618228-2fe329fc7546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXNoaW9uJTIwZ29sZHxlbnwwfHx8fDE3Njk5NzM5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611886163859-7cf2a22c26ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYXNoaW9uJTIwZ29sZHxlbnwwfHx8fDE3Njk5NzM5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fashion gold"
     }
   ]
